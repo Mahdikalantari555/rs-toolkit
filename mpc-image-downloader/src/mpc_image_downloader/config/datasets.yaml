@@ -1,0 +1,24 @@
+sentinel2_l2a:
+  label: "Sentinel-2 (L2A)"
+  collection: "sentinel-2-l2a"
+  cloud_field: "eo:cloud_cover"
+  datetime_field: "datetime"
+  table:
+    columns: ["item_id", "date", "cloud", "platform", "tile"]
+  assets:
+    groups:
+      rgb: ["B04", "B03", "B02"]
+      all: ["B01", "B02", "B03", "B04", "B05", "B06", "B07", "B08", "B8A", "B09", "B11", "B12"]
+
+landsat_c2_l2:
+  label: "Landsat 8/9 (C2 L2)"
+  collection: "landsat-c2-l2"
+  cloud_field: "eo:cloud_cover"
+  datetime_field: "datetime"
+  table:
+    columns: ["item_id", "date", "cloud", "platform", "pathrow"]
+  assets:
+    groups:
+      rgb: ["red", "green", "blue"]
+      all: ["red", "green", "blue", "nir08", "swir16", "swir22"]
+
